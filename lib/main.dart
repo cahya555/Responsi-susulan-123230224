@@ -9,9 +9,11 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   await Hive.initFlutter();
-
   await Hive.openBox(
     'favorite_spells',
+  );
+  await Hive.openBox(
+    'selected_house',
   );
 
   runApp(

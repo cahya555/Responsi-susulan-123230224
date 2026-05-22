@@ -107,18 +107,6 @@ class LoginView extends GetView<LoginController> {
                           ),
                         ),
                         const SizedBox(height: 20),
-                        const Text(
-                          'Username : admin',
-                          style: TextStyle(
-                            color: Colors.grey,
-                          ),
-                        ),
-                        const Text(
-                          'Password : 12345',
-                          style: TextStyle(
-                            color: Colors.grey,
-                          ),
-                        ),
                       ],
                     ),
                   ),

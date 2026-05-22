@@ -20,15 +20,11 @@ class CharacterController extends GetxController {
     try {
 
       isLoading(true);
-
       final data = await ApiProvider.getCharacters();
-
       characters.value = data
           .map((e) => CharacterModel.fromJson(e))
           .toList();
-
     } finally {
-
       isLoading(false);
     }
   }

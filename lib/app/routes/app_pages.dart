@@ -2,15 +2,16 @@ import 'package:get/get.dart';
 
 import '../modules/login/views/login_view.dart';
 import '../modules/login/bindings/login_binding.dart';
-
+import '../modules/home/views/home_view.dart';
 import '../modules/characters/views/character_view.dart';
 import '../modules/characters/views/detail_character_view.dart';
 import '../modules/characters/bindings/character_binding.dart';
-
+import '../modules/house/views/house_view.dart';
+import '../modules/house/bindings/house_binding.dart';
 import '../modules/spells/views/spell_view.dart';
 import '../modules/spells/views/favorite_spell_view.dart';
 import '../modules/spells/bindings/spell_binding.dart';
-
+import '../modules/profile/views/profile_view.dart';
 import '../modules/splash/views/splash_view.dart';
 
 import 'app_routes.dart';
@@ -23,7 +24,7 @@ class AppPages {
     ),
     GetPage(
       name: Routes.LOGIN,
-      page: () =>  LoginView(),
+      page: () => LoginView(),
       binding: LoginBinding(),
     ),
     GetPage(
@@ -44,6 +45,19 @@ class AppPages {
       name: Routes.FAVORITE,
       page: () => const FavoriteSpellView(),
       binding: SpellBinding(),
+    ),
+    GetPage(
+      name: Routes.HOME,
+      page: () => const HomeView(),
+    ),
+    GetPage(
+      name: Routes.HOUSE,
+      page: () => const HouseView(),
+      binding: HouseBinding(),
+    ),
+    GetPage(
+      name: Routes.PROFILE,
+      page: () => const ProfileView(),
     ),
   ];
 }

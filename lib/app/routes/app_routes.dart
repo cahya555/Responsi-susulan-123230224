@@ -5,4 +5,7 @@ abstract class Routes {
   static const DETAIL_CHARACTER = '/detail-character';
   static const SPELL = '/spell';
   static const FAVORITE = '/favorite';
+  static const HOME = '/home';
+  static const HOUSE = '/house';
+  static const PROFILE = '/profile';
 }
