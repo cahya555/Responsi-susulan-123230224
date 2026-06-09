@@ -15,12 +15,21 @@ class ApiProvider {
     final response = await dio.get(
       'https://potterapi-fedeperin.vercel.app/en/spells',
     );
+
     return response.data;
   }
 
   static Future<List<dynamic>> getHouses() async {
     final response = await dio.get(
       'https://potterapi-fedeperin.vercel.app/en/houses',
+    );
+
+    return response.data;
+  }
+
+  static Future<List<dynamic>> getBooks() async {
+    final response = await dio.get(
+      'https://potterapi-fedeperin.vercel.app/en/books',
     );
 
     return response.data;

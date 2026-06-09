@@ -31,13 +31,13 @@ class LoginController extends GetxController {
 
       return;
     }
-    if (username.text == 'dapol' && password.text == '123230203') {
+    if (username.text == 'Cahya' && password.text == '123230224') {
       await SharedPrefService.saveLogin();
 
       Get.snackbar(
         'Success',
         'Login berhasil',
-        backgroundColor: Colors.green,
+        backgroundColor: const Color.fromARGB(255, 69, 28, 232),
         colorText: Colors.white,
         snackPosition: SnackPosition.TOP,
       );
@@ -49,7 +49,7 @@ class LoginController extends GetxController {
       Get.snackbar(
         'Failed',
         'Username atau Password salah',
-        backgroundColor: Colors.red,
+        backgroundColor: const Color.fromARGB(255, 186, 26, 14),
         colorText: Colors.white,
         snackPosition: SnackPosition.TOP,
       );

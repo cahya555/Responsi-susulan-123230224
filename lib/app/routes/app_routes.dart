@@ -1,3 +1,5 @@
+import 'package:flutter/material.dart';
+
 abstract class Routes {
   static const SPLASH = '/splash';
   static const LOGIN = '/login';
@@ -8,4 +10,6 @@ abstract class Routes {
   static const HOME = '/home';
   static const HOUSE = '/house';
   static const PROFILE = '/profile';
+  static const BOOK = '/book';
+  static const DETAIL_BOOK = '/detail-book';
 }

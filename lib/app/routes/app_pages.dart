@@ -13,6 +13,9 @@ import '../modules/spells/views/favorite_spell_view.dart';
 import '../modules/spells/bindings/spell_binding.dart';
 import '../modules/profile/views/profile_view.dart';
 import '../modules/splash/views/splash_view.dart';
+import '../modules/books/bindings/book_binding.dart';
+import '../modules/books/views/book_view.dart';
+import '../modules/books/views/detail_book_view.dart';
 
 import 'app_routes.dart';
 
@@ -58,6 +61,15 @@ class AppPages {
     GetPage(
       name: Routes.PROFILE,
       page: () => const ProfileView(),
+    ),
+    GetPage(
+      name: Routes.BOOK,
+      page: () => const BookView(),
+      binding: BookBinding(),
+    ),
+    GetPage(
+      name: Routes.DETAIL_BOOK,
+      page: () => const DetailBookView(),
     ),
   ];
 }

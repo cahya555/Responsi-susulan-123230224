@@ -77,6 +77,16 @@ class HomeView extends StatelessWidget {
                       );
                     },
                   ),
+                  _buildMenuCard(
+                    title: 'Books',
+                    icon: Icons.menu_book,
+                    color: Colors.indigo,
+                    onTap: () {
+                      Get.toNamed(
+                        Routes.BOOK,
+                      );
+                    },
+                  ),
                 ],
               ),
             ),
